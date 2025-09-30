@@ -1,0 +1,27 @@
+{
+  "name": "alldomainschecker",
+  "version": "1.0.0",
+  "description": "Checker for the AllDomains project",
+  "main": "index.js",
+  "dependencies": {
+    "got": "^14.4.9"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soldebug/alldomainschecker.git"
+  },
+  "keywords": [
+    "Checker",
+    "AllDomains"
+  ],
+  "author": "soldebug",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/soldebug/alldomainschecker/issues"
+  },
+  "homepage": "https://github.com/soldebug/alldomainschecker#readme"
+}
